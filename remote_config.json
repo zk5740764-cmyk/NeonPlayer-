@@ -11,7 +11,7 @@
   "browser_downloads_enabled": true,
   "downloads_off_message": "Downloads are turned off right now. Please try again later.",
   "subtitles_enabled": true,
-  "background_playback_enabled": false,
+  "background_playback_enabled": true,
   "pip_enabled": true,
   "cast_enabled": true,
   "disabled_qualities": [],
