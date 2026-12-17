@@ -3,32 +3,11 @@
   "categories": [
     "Home",
     "Chelo Hop",
-    "Trending",
-    "Recently uploaded",
-    "Haryanvi Movies",
-    "Bhojpuri Movies",
-    "Punjabi Movies",
-    "Kashmiri Movies",
-    "South Indian Movies",
-    "Bollywood Hits",
-    "Punjabi Hits",
-    "Haryanvi Hits",
-    "Bhojpuri Hits",
-    "Bollywood Movies",
-    "Arijit Singh",
-    "Shreya Ghoshal",
-    "Jubin Nautiyal",
-    "Gaming",
-    "News",
-    "Sports",
-    "Movies",
-    "TV Serials",
-    "Comedy",
-    "WhatsApp Status",
-    "Tech",
-    "Cooking",
-    "Cartoons",
-    "Devotional"
+    "All",
+    "Music",
+    "Mixes",
+    "Late Night Sufi",
+    "Indian pop music"
   ],
   "category_queries": {
     "Bollywood Hits": [
@@ -371,6 +350,34 @@
     "Fashion": [
       "fashion trends {year}",
       "fashion haul {year}"
+    ],
+    "Late Night Sufi": [
+      "late night sufi songs",
+      "sufi songs {year}",
+      "sufi mashup night",
+      "sufi hindi songs"
+    ],
+    "All": [
+      "trending videos {year}",
+      "latest video today",
+      "new hindi video"
+    ],
+    "Music": [
+      "new hindi songs {year}",
+      "trending indian songs this week",
+      "latest songs {year}"
+    ],
+    "Mixes": [
+      "hindi songs mix {year}",
+      "bollywood nonstop mashup",
+      "dj remix songs {year}",
+      "lofi mix hindi"
+    ],
+    "Indian pop music": [
+      "indian pop songs {year}",
+      "indian pop music new",
+      "hindi pop songs",
+      "indie pop india {year}"
     ]
   },
   "music_singers": [
